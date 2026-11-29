@@ -1,4 +1,19 @@
 # MG BMU Research
+
+
+## Battery Management Unit
+
+<p align="center">
+  <img src="photos/BMU/bmu-overview.jpg"
+       alt="MG ZS EV LFP BMU PCB with J1, J2 and J5 identified"
+       width="600">
+</p>
+
+*Australian MG ZS EV 51.1 kWh LFP BMU.
+Component-side view, showing J1, J2 and J5
+connector identifications.*
+
+
 Australian MG ZS EV (2022+ generation) — living hardware reference.
 
 **Revision 0.1.0 — 2026-11-29.** Independent reverse-engineering notes, not manufacturer service instructions. Initially maintained by mackelec.
