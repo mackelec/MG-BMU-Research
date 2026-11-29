@@ -19,6 +19,7 @@ Australian MG ZS EV (2022+ generation) — living hardware reference.
 **Revision 0.1.0 — 2026-11-29.** Independent reverse-engineering notes, not manufacturer service instructions. Initially maintained by mackelec.
 
 - [Battery variants](hardware/batteries.md)
+- [51.1 kWh LFP teardown, CMU and module photographs](hardware/LFP-51kWh-teardown.md)
 - [External connector BY458 / CMC32](hardware/BY458.md)
 - [BMU components and connectors](hardware/BMU.md)
 - [BMU connector pinouts — J1 to J5](hardware/BMU-connector-pinouts.md)

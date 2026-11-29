@@ -1,0 +1,127 @@
+# MG ZS EV 51.1 kWh LFP — battery teardown
+
+Australian 2022+ Standard Range battery. Owner photographs from October–November 2024. Independent hardware reference, not service instructions.
+
+**Safety:** Exposed EV cells and terminals can retain lethal energy even with the vehicle disconnected. These photographs are historical evidence, not instructions for disassembly, testing or energising a pack.
+
+## Architecture
+
+![LFP battery architecture](../diagrams/LFP-120S-architecture.svg)
+
+| Parameter | Finding | Basis |
+|---|---|---|
+| Advertised energy | 51.1 kWh | Vehicle variant identification |
+| Chemistry | LFP | Variant and MG S70–S73 |
+| Physical assemblies | 6 | Owner observation |
+| Electrical submodules | 12 × 10S1P | S70 |
+| Series configuration | 120S1P | Derived from S70 |
+| Nominal voltage | 384 V | Calculated at 3.2 V/cell, not a measured label value |
+| CMUs | 6 | S73 |
+| Cells per CMU | 20 (two 10S1P submodules) | S73 |
+
+The diagram shows the serial communication chain and conceptual sensing relationships, not the HV series connections or exact physical layout.
+
+## Photographic reference
+
+### module assembly
+
+![Module assembly — external terminals and polarity markings.](../photos/LFP-51kWh/module-assembly.jpg)
+
+Module assembly — external terminals and polarity markings.
+
+Original: `PXL_20241020_015906600 (Large).jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### pack internal overview
+
+![Open pack, module covers and internal wiring.](../photos/LFP-51kWh/pack-internal-overview.jpg)
+
+Open pack, module covers and internal wiring.
+
+Original: `PXL_20241020_004426118 (Large).jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### module layout
+
+![Module arrangement with covers and terminal positions visible.](../photos/LFP-51kWh/module-layout.jpg)
+
+Module arrangement with covers and terminal positions visible.
+
+Original: `PXL_20241020_004043695 (Large).jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### BMU mounting
+
+![BMU enclosure and internal harness mounting near the pack interface.](../photos/LFP-51kWh/BMU-mounting.jpg)
+
+BMU enclosure and internal harness mounting near the pack interface.
+
+Original: `PXL_20241019_233603517 (2) (Large).jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### central busbars
+
+![Central intermodule connections and protective covers.](../photos/LFP-51kWh/central-busbars.jpg)
+
+Central intermodule connections and protective covers.
+
+Original: `PXL_20241019_233547422 (Large).jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### pack open side
+
+![Open battery enclosure viewed from the side.](../photos/LFP-51kWh/pack-open-side.jpg)
+
+Open battery enclosure viewed from the side.
+
+Original: `PXL_20241019_233542291 (Large).jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### CMU component detail
+
+![CMU component detail: square IC, Pulse HMU2129NL and PCB marking PWB26180901.](../photos/LFP-51kWh/CMU-component-detail.jpg)
+
+CMU component detail: square IC, Pulse HMU2129NL and PCB marking PWB26180901.
+
+Original: `PXL_20241103_004757427.jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### CMU PCB
+
+![Complete CMU PCB showing two similar circuit sections.](../photos/LFP-51kWh/CMU-PCB.jpg)
+
+Complete CMU PCB showing two similar circuit sections.
+
+Original: `PXL_20241103_004739019.jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### CMU label
+
+![SAIC MOTOR CMU Assembly, part number 10972222, variant N3, date marking 220826.](../photos/LFP-51kWh/CMU-label.jpg)
+
+SAIC MOTOR CMU Assembly, part number 10972222, variant N3, date marking 220826.
+
+Original: `PXL_20241103_004851138.jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### cell sensing flex
+
+![Flexible cell sensing circuit; marking V10/PWR/NTC3 visible.](../photos/LFP-51kWh/cell-sensing-flex.jpg)
+
+Flexible cell sensing circuit; marking V10/PWR/NTC3 visible.
+
+Original: `PXL_20241022_222408739.jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+### module internals
+
+![Opened module showing two sensing flex circuits and terminal construction.](../photos/LFP-51kWh/module-internals.jpg)
+
+Opened module showing two sensing flex circuits and terminal construction.
+
+Original: `PXL_20241022_222012172.jpg`. Public copy re-encoded without EXIF metadata; visible labels retained.
+
+## CMU identification
+
+| Item | Observation |
+|---|---|
+| Assembly | SAIC MOTOR CMU Assembly |
+| Part number | 10972222 |
+| Variant / date marking | N3 / 220826 |
+| PCB | PWB26180901 |
+| Magnetic component marking | Pulse HMU2129NL |
+| Monitoring ICs | Two visible; exact identity not established |
+
+## Sources
+
+MG ZS EV service wiring documentation, ESS Internal Circuit-LFP 51kWh, S70–S73 (original drawings not redistributed). S70 shows M1–M12 as 10S1P; S73 shows six monitoring units and paired submodules. Owner photographs as listed above.

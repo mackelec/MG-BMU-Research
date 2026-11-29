@@ -1,13 +1,17 @@
 # Australian MG ZS EV battery variants
+
 | Item | Standard range | Long range |
 |---|---|---|
 | Advertised energy | 51.1 kWh | 72.6 kWh |
 | Chemistry | LFP | NMC |
-| Physical modules | 6 (owner reported) | Unknown |
-| Internal submodules | 12 (owner reported) | Unknown |
-| Series cell groups | 120 hypothesis | 96 hypothesis |
-| Nominal voltage / Ah | Australian label needed | Australian label needed |
+| Physical assemblies | 6 (owner observation) | Unknown |
+| Internal submodules | 12 × 10S1P (MG S70) | Unknown |
+| Series cell groups | 120S1P (derived from S70) | 96 hypothesis |
+| Nominal voltage / Ah | 384 V calculated at 3.2 V/cell; label / Ah pending | Australian label needed |
+| Monitoring units | 6, each serving two submodules (S73) | Unknown |
 
-The LFP hypothesis is consistent with a reported overseas 384 V / 131 Ah label and a 438 V rescue-manual voltage (120 × 3.65 V). Neither establishes the Australian pack's exact architecture. Ten series groups per submodule is an inference, not a count. Long range enclosure is reported visually similar; internal layout unknown.
+[51.1 kWh LFP teardown and photographs](LFP-51kWh-teardown.md)
 
-Exterior photographs taken 2024-08-09, identified by owner as the LFP pack, are retained in the local review folder (not yet cleared for publication). Internal and label photographs pending.
+![LFP architecture](../diagrams/LFP-120S-architecture.svg)
+
+Source: MG service wiring sections S70–S73 and owner observations. Original drawings remain private. Long range enclosure is reported visually similar; internal layout unknown. Exterior photos remain outside this update.
