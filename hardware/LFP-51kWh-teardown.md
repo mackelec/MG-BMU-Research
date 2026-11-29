@@ -16,10 +16,20 @@ Australian 2022+ Standard Range battery. Owner photographs from October–Novemb
 | Electrical submodules | 12 × 10S1P | S70 |
 | Series configuration | 120S1P | Derived from S70 |
 | Nominal voltage | 384 V | Calculated at 3.2 V/cell, not a measured label value |
-| CMUs | 6 | S73 |
-| Cells per CMU | 20 (two 10S1P submodules) | S73 |
+| CMU PCB assemblies | 6 | S73 and owner observation |
+| Individual monitoring circuits | 12 (two per PCB) | Owner observation and PCB photographs |
+| Cells per CMU PCB | 20 (two 10S1P submodules) | S73 |
+| Cells per monitoring circuit | 10 | Owner observation |
 
 The diagram shows the serial communication chain and conceptual sensing relationships, not the HV series connections or exact physical layout.
+
+## Dual CMU architecture
+
+Each physical battery module houses two electrically distinct 10S1P submodules, each with its own sensing connector. Each physical CMU PCB contains two monitoring circuits, one serving each submodule. Across the pack this means six CMU boards and twelve monitoring circuits, not twelve separate boards.
+
+![Dual CMU architecture](../diagrams/LFP-dual-CMU.svg)
+
+The internal communication path between the two circuits on a board is not yet independently traced.
 
 ## Photographic reference
 
@@ -120,7 +130,13 @@ Original: `PXL_20241022_222012172.jpg`. Public copy re-encoded without EXIF meta
 | Variant / date marking | N3 / 220826 |
 | PCB | PWB26180901 |
 | Magnetic component marking | Pulse HMU2129NL |
-| Monitoring ICs | Two visible; exact identity not established |
+| Monitoring ICs | Two per PCB; likely Analog Devices ADBMS6815 |
+| Original recorded marking | ABMS6815 |
+| Identification status | Provisional; direct visual reading with probable transcription error |
+
+During direct visual inspection, the marking was read and recorded as `ABMS6815`. A minor transcription error is assumed; the likely device is the Analog Devices **ADBMS6815**. The available photograph does not independently resolve the full marking, but the package and surrounding circuitry, including isoSPI magnetic components, support this identification. Exact ordering suffix is unverified.
+
+Manufacturer reference: [Analog Devices ADBMS6815](https://www.analog.com/en/products/adbms6815.html).
 
 ## Sources
 

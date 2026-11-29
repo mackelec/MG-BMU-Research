@@ -8,7 +8,9 @@
 | Internal submodules | 12 × 10S1P (MG S70) | Unknown |
 | Series cell groups | 120S1P (derived from S70) | 96 hypothesis |
 | Nominal voltage / Ah | 384 V calculated at 3.2 V/cell; label / Ah pending | Australian label needed |
-| Monitoring units | 6, each serving two submodules (S73) | Unknown |
+| CMU PCB assemblies | 6, each serving two submodules (S73) | Unknown |
+| Individual monitoring circuits | 12, two per PCB; 10 cells per circuit | Unknown |
+| Monitoring IC | Likely ADBMS6815; recorded marking ABMS6815 (provisional) | Unknown |
 
 [51.1 kWh LFP teardown and photographs](LFP-51kWh-teardown.md)
 
