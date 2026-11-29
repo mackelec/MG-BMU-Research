@@ -46,6 +46,25 @@ Close-up of the external interface assembly: orange HV-related connectors, grey 
 Original photographs: `PXL_20240809_022803071 (Medium).jpg` and `PXL_20240809_022830882 (Medium).jpg`. Public copies cropped and re-encoded without EXIF metadata; visible labels retained.
 
 
+### Battery assembly identification — 9 August 2024
+
+![SAIC battery assembly label, unique barcode and serial redacted](../photos/LFP-51kWh/pack-identification-label.jpg)
+
+| Label field | Observed marking |
+|---|---|
+| Manufacturer | SAIC MOTOR |
+| Description | BATTERY ASM-HV |
+| Assembly identifier | D11406668 |
+| Variant marking | ATBS |
+| Country | CHINA |
+| Date code | 221013 (likely 13 October 2022) |
+| Additional marking | BU131A60S |
+| BMS reference marking | ROEWE131/BMS-20 |
+
+The label does not explicitly specify capacity, voltage or cell count. The 131 in the markings may refer to 131 Ah, but the coding convention is unverified. At 384 V nominal, 131 Ah would imply 50.304 kWh; this is conditional, not a verified rating for this pack.
+
+Original: `PXL_20240809_014931566.jpg`. Public copy re-encoded without EXIF; unique barcode and serial obscured. Original retained privately by owner.
+
 ### module assembly
 
 ![Module assembly — external terminals and polarity markings.](../photos/LFP-51kWh/module-assembly.jpg)
