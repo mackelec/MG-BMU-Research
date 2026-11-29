@@ -15,3 +15,25 @@ Australian MG ZS EV (2022+ generation) — living hardware reference.
 Evidence labels: SOURCE = supplied connector document; REPORTED = observation or prior bench record reproduced in chat, not independently rechecked for this release; INFERRED = hypothesis; UNKNOWN = not established.
 
 Acknowledgement: MatoLeno and Jonny's earlier bench and firmware research motivated this documentation. No private collaborator files are included.
+
+
+## Component photographs
+
+### Freescale / NXP SPC5744PMMM9
+
+![SPC5744PMMM9](photos/BMU/components/SPC5744PMMM9-contrast.png)
+
+Main battery management processor.
+Observed marking: `SPC5744PMMM9`.
+Silicon mask: `1N15P`.
+
+### Freescale / NXP MC33FS6503CAE
+
+![MC33FS6503CAE](photos/BMU/components/MC33FS6503CAE-contrast.png)
+
+System Basis Chip (SBC).
+Observed markings: `MC55FS` and `6503CAE`.
+
+Both photographs are cropped and contrast-enhanced
+from original photographs taken on 26 November 2026.
+No generative reconstruction was used.
