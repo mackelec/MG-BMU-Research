@@ -1,6 +1,6 @@
 # MG ZS EV 51.1 kWh LFP — battery teardown
 
-Australian 2022+ Standard Range battery. Owner photographs from October–November 2024. Independent hardware reference, not service instructions.
+Australian 2022+ Standard Range battery. Owner photographs from August–November 2024. Independent hardware reference, not service instructions.
 
 **Safety:** Exposed EV cells and terminals can retain lethal energy even with the vehicle disconnected. These photographs are historical evidence, not instructions for disassembly, testing or energising a pack.
 
@@ -32,6 +32,19 @@ Each physical battery module houses two electrically distinct 10S1P submodules, 
 The internal communication path between the two circuits on a board is not yet independently traced.
 
 ## Photographic reference
+
+### Pack exterior — 9 August 2024
+
+![Complete LFP battery enclosure](../photos/LFP-51kWh/pack-exterior-overview.jpg)
+
+Complete 51.1 kWh LFP battery enclosure with external interface assembly visible.
+
+![External interface assembly](../photos/LFP-51kWh/pack-exterior-connectors.jpg)
+
+Close-up of the external interface assembly: orange HV-related connectors, grey low-voltage vehicle interface with green insert (BY458 candidate), and two coolant connections. See the [BY458 connector reference](BY458.md). The photograph alone does not establish connector pin numbering or mating-face orientation.
+
+Original photographs: `PXL_20240809_022803071 (Medium).jpg` and `PXL_20240809_022830882 (Medium).jpg`. Public copies cropped and re-encoded without EXIF metadata; visible labels retained.
+
 
 ### module assembly
 
