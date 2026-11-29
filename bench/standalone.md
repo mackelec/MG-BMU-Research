@@ -13,4 +13,4 @@ Owner reports both wake inputs tied together through **one common 1 kΩ resistor
 | J2-9 | PTCAN-L | CAN L |
 | J2-10/11 | HCAN | Not connected |
 
-Earlier chat reports 500 mA current limit, ~135 mA operation, 500 kbit/s CAN, 11 distinct IDs and acknowledgements; original logs not checked. Neither wake input has been tested individually in this release. Prior chat also mentioned a J2-2/J2-6 HVIL link, but its actual presence and pin functions are unresolved; **not included as a wiring instruction**. No power supplied via JTAG. Isolated BMU only.
+Earlier chat reports 500 mA current limit, ~135 mA operation, 500 kbit/s CAN, 11 distinct IDs and acknowledgements; original logs not checked. Neither wake input has been tested individually in this release. Earlier chat mentioned an HVIL link, but S72 identifies J2-2 as source and J2-26 as return (not J2-6). Actual bench link is unverified; **no interlock bridging instruction is included**. No power supplied via JTAG. Isolated BMU only.

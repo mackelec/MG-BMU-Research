@@ -6,3 +6,5 @@
 - Pending: PCB photos and silkscreen, internal LFP photographs, raw continuity records, exact JAE keying, raw JTAG logs, bench supply measurements, NMC layout.
 
 All SVGs are newly reconstructed editable diagrams, not byte-identical recovered originals. No private collaborator archives, serial-number photographs or manufacturer PDFs are included in the public tree.
+
+- BMU harness J1–J5: MG ESS Internal Circuit LFP 51kWh S72–S73, pages 3–4 of private extract; 45 schematic-derived assignments, original drawings not redistributed. See [pinout tables](../hardware/BMU-connector-pinouts.md).

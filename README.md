@@ -21,6 +21,7 @@ Australian MG ZS EV (2022+ generation) — living hardware reference.
 - [Battery variants](hardware/batteries.md)
 - [External connector BY458 / CMC32](hardware/BY458.md)
 - [BMU components and connectors](hardware/BMU.md)
+- [BMU connector pinouts — J1 to J5](hardware/BMU-connector-pinouts.md)
 - [Standalone bench operation](bench/standalone.md)
 - [JTAG and Raspberry Pi wiring](bench/JTAG.md)
 - [Evidence and outstanding work](references/evidence.md)

@@ -1,4 +1,6 @@
-# J3 JTAG / Nexus
+# PCB debug header — JTAG / Nexus
+
+Previously called J3 in bench notes; distinct from the manufacturer harness J3 contactor-control connector in S73.
 ![J3 logical pinout](../diagrams/J3.svg)
 ![Pi wiring](../diagrams/Pi-JTAG.svg)
 
